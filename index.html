@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Kunnithi Treecharoensomboon · Portfolio</title>
+  <meta name="description" content="Portfolio of Kunnithi Treecharoensomboon — Software & Data Engineer." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <!-- Interactive Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="#"><span class="logo">KT</span> <span class="name">Kunnithi Treecharoensomboon</span></a>
+      <nav class="nav">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero container">
+      <h1>Software & Data Engineer</h1>
+      <p class="tagline">
+        I build data-driven web apps, automate pipelines, and prototype ML systems. Comfortable across the stack: Python · SQL · JavaScript (React, Node.js, Flask).
+      </p>
+      <div class="cta">
+        <a class="btn" href="assets/resume.pdf" target="_blank" rel="noopener">Download Resume</a>
+        <a class="btn ghost" href="https://github.com/Arnnoon" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn ghost" href="https://www.linkedin.com/in/kunnithi-treecharoensomboon/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+
+    <section id="projects" class="container">
+      <h2>Projects</h2>
+      <div id="project-grid" class="grid"></div>
+    </section>
+
+    <section id="experience" class="container">
+      <h2>Experience</h2>
+      <div class="timeline">
+        <article class="card">
+          <h3>Data Engineer Intern — Agoda</h3>
+          <p class="meta">Aug 2023 – May 2024 · Bangkok, TH</p>
+          <ul>
+            <li>Optimized ELT workflows for performance & accuracy.</li>
+            <li>Automated database documentation with GPT + Flask (−70–80% manual work).</li>
+            <li>Prototyped supervised ML models for predictive analytics.</li>
+          </ul>
+        </article>
+        <article class="card">
+          <h3>Data Analyst Intern — Jaspal</h3>
+          <p class="meta">Jun 2023 – Aug 2023 · Bangkok, TH</p>
+          <ul>
+            <li>Built RFM segmentation and improved ELT pipeline reliability.</li>
+            <li>Partnered with stakeholders; delivered dashboards in Power BI & Superset.</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section id="skills" class="container">
+      <h2>Skills</h2>
+      <div class="skills">
+        <div>
+          <h4>Languages</h4>
+          <p>Python, SQL, JavaScript, C, R, PHP</p>
+        </div>
+        <div>
+          <h4>Frameworks/Tools</h4>
+          <p>React, Node.js, Flask, Power BI, Superset, Git</p>
+        </div>
+        <div>
+          <h4>Databases</h4>
+          <p>PostgreSQL, MySQL</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="container">
+      <h2>Contact</h2>
+      <p>Bangkok, Thailand · <a href="mailto:aun.kunnithi@gmail.com">aun.kunnithi@gmail.com</a> · <a href="tel:+66964418826">+66 96 441 8826</a></p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Kunnithi Treecharoensomboon · <a href="https://github.com/Arnnoon" target="_blank" rel="noopener">GitHub</a></p>
+    </div>
+  </footer>
+
+  <script src="js/projects.js"></script>
+  <script src="js/background.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+# Ignore compressed archives
+*.zip
+
+# OS metadata
+.DS_Store
+Thumbs.db
